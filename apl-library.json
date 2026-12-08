@@ -1,0 +1,20 @@
+{
+  "name": "wscan",
+  "package": "wscan",
+  "version": "1.0.0",
+  "title": "مكتبة wscan للغة APL",
+  "description": "مكتبة wscan للغة APL. كلمات عربية للغة APL تلف حزمة wscan.",
+  "entry": "wscan_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wscan"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wscan"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wscan"
+}
