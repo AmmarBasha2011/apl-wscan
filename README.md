@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة wscan للغة APL
 
 مكتبة wscan للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wscan`.
